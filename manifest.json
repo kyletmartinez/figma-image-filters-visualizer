@@ -1,0 +1,11 @@
+{
+    "name": "Image Filters Visualizer",
+    "id": "image-filters-visualizer",
+    "api": "1.0.0",
+    "main": "code.js",
+    "ui": "ui.html",
+    "permissions": [],
+    "editorType": [
+        "figma"
+    ]
+}
